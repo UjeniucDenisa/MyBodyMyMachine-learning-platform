@@ -1,0 +1,180 @@
+/* =========================
+   PAGE FRAME (APP LAYOUT)
+   ========================= */
+
+.pageRoot {
+  min-height: 100vh;
+  position: relative;
+  background: linear-gradient(180deg, #dff1f7 0%, #eef6f9 100%);
+  font-family: "Comic Neue", "Patrick Hand", cursive;
+  overflow: hidden;
+}
+
+/* =========================
+   TOP BAR
+   ========================= */
+
+.pageTopBar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  padding: 16px 28px;
+}
+
+.pageTopLeft,
+.pageTopRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pageTopCenter {
+  flex: 1;
+}
+
+.pageTopLabel {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.miniIcon {
+  font-size: 20px;
+}
+
+/* =========================
+   CONTENT
+   ========================= */
+
+.pageContent {
+  position: relative;
+  z-index: 2;
+  padding: 24px 32px 120px;
+}
+
+/* =========================
+   RIGHT ACTIONS (SETĂRI / LOGOUT)
+   ========================= */
+
+.pageRightActions {
+  position: absolute;
+  top: 16px;
+  right: 28px;
+  z-index: 3;
+  display: flex;
+  gap: 10px;
+}
+
+.actionBtn {
+  background: white;
+  border: 2px solid #000;
+  border-radius: 18px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.actionBtn .gear {
+  margin-left: 4px;
+}
+
+/* =========================
+   HELP BAR
+   ========================= */
+
+.helpBar {
+  position: fixed;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 64px);
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 16px 24px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 3;
+}
+
+.helpTitle {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.helpSub {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.helpRight {
+  display: flex;
+  gap: 12px;
+}
+
+.helpBtn {
+  border-radius: 20px;
+  padding: 10px 18px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.helpBtn.light {
+  background: #e6f0ff;
+}
+
+.helpBtn.dark {
+  background: #111;
+  color: white;
+}
+
+/* =========================
+   FOOTER STRIP
+   ========================= */
+
+.pageFooterStrip {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 48px;
+  background: #0e2a35;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  font-size: 13px;
+  z-index: 2;
+}
+
+.tinyRole {
+  opacity: 0.7;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .pageContent {
+    padding: 20px 16px 140px;
+  }
+
+  .pageRightActions {
+    top: 12px;
+    right: 16px;
+    flex-direction: column;
+  }
+
+  .helpBar {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

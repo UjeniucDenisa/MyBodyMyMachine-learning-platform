@@ -1,0 +1,116 @@
+/* layout.css */
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.page h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.page p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  max-width: 700px;
+}
+
+.back-btn {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+}
+
+.organ-info .info-box {
+  background: white;
+  border-radius: 18px;
+  padding: 16px 20px;
+  margin: 14px 0;
+  max-width: 700px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.body-silhouette img {
+  max-height: 420px;
+}
+/* ===== Teacher Suggestions ===== */
+
+.form-card {
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group select,
+.form-group textarea {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  resize: none;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #5fb3ff;
+  box-shadow: 0 0 0 2px rgba(95, 179, 255, 0.2);
+}
+
+.send-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  background: #5fb3ff;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background: #4aa3f0;
+}
+/* ===== Learning Suggestions ===== */
+
+.suggestions-section {
+  margin-top: 30px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.suggestions-section h2 {
+  margin-bottom: 14px;
+}
+
+.suggestion-card {
+  background: white;
+  border-radius: 16px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  text-align: left;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.suggestion-card p {
+  margin: 6px 0 0;
+  font-size: 16px;
+}

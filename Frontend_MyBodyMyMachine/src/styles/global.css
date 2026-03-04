@@ -1,0 +1,17 @@
+/* global.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Comic Neue", "Patrick Hand", cursive;
+  background: linear-gradient(135deg, #f7f2ff, #e8f6ff);
+  color: #2c2c2c;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32px;
+}

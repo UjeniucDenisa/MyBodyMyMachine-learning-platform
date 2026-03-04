@@ -1,0 +1,33 @@
+/* buttons.css */
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-size: 18px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.start-game-btn {
+  background: #ff4d6d;
+  color: white;
+  font-size: 28px;
+  padding: 20px 48px;
+  margin: 30px 0;
+}
+
+.back-btn {
+  background: #ddd;
+}
+
+.submit-btn,
+.next-btn {
+  background: #5fb3ff;
+  color: white;
+  margin-top: 20px;
+}

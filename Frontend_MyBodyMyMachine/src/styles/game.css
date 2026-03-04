@@ -1,0 +1,94 @@
+/* game.css */
+.game-play .organ-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.organ-btn {
+  background: #f0f0f0;
+}
+
+.organ-btn.selected {
+  background: #5fb3ff;
+  color: white;
+}
+
+
+/* ===== LAYOUT JOC ===== */
+.game-layout {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin: 30px 0;
+  margin-top: 40px;  
+}
+
+/* STÂNGA */
+.game-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* DREAPTA */
+.game-right {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 60px;
+}
+
+/* BALON TEXT */
+.speech-box {
+  background: white;
+  padding: 14px 22px;
+  border-radius: 22px;
+  margin-bottom: 18px;
+  max-width: 420px;
+  font-size: 16px;
+}
+
+/* SILUETĂ */
+.body-silhouette img {
+  height: 420px;
+}
+
+/* FACTS */
+.facts-box {
+  background: white;
+  padding: 16px;
+  border-radius: 18px;
+  width:420px;
+  text-align: left;
+}
+
+.facts-box label {
+  display: block;
+  margin-bottom: 10px;
+}
+/* ===== GAME RESULT ===== */
+
+.fact-result {
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+}
+
+.fact-result.ok {
+  background: #e6f7e6;
+  color: #1a7f1a;
+}
+
+.fact-result.bad {
+  background: #fdeaea;
+  color: #a30000;
+}
+
+/* evidențiere organ corect */
+.body-silhouette img.highlight {
+  filter: drop-shadow(0 0 12px rgba(0, 200, 0, 0.6));
+}
+

@@ -1,0 +1,92 @@
+/* =========================
+   STICKER BACKGROUND LAYER
+   ========================= */
+
+.sticker-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* =========================
+   STICKER ELEMENT
+   ========================= */
+
+.sticker {
+  position: absolute;
+  opacity: 0.22;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.12));
+  transform: rotate(var(--rot));
+}
+
+/* SVG icons sizing */
+.sticker svg {
+  width: 110px;
+  height: auto;
+}
+
+/* =========================
+   STICKER POSITIONS
+   ========================= */
+
+.s1 {
+  top: 8%;
+  left: 6%;
+  --rot: -12deg;
+}
+
+.s2 {
+  top: 14%;
+  right: 10%;
+  --rot: 8deg;
+}
+
+.s3 {
+  bottom: 18%;
+  left: 10%;
+  --rot: 6deg;
+}
+
+.s4 {
+  bottom: 14%;
+  right: 14%;
+  --rot: -8deg;
+}
+
+.s5 {
+  top: 40%;
+  left: 3%;
+  --rot: -14deg;
+}
+
+.s6 {
+  top: 42%;
+  right: 4%;
+  --rot: 12deg;
+}
+
+/* =========================
+   VARIANT: LOGIN / REGISTER
+   ========================= */
+
+.sticker-layer.login .sticker svg {
+  width: 90px;
+  opacity: 0.18;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+  .sticker svg {
+    width: 70px;
+  }
+
+  .s5,
+  .s6 {
+    display: none;
+  }
+}

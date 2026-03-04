@@ -1,0 +1,198 @@
+/* =========================
+   LOGIN / REGISTER PAGE
+   ========================= */
+
+.loginRoot {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #cfe8ef 0%, #eaf6fa 100%);
+  font-family: "Comic Neue", "Patrick Hand", cursive;
+  position: relative;
+  overflow: hidden;
+}
+
+/* =========================
+   TOP BAR
+   ========================= */
+
+.landingTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.landingBrand {
+  display: flex;
+  align-items: center;
+}
+
+.landingNav a {
+  margin-left: 24px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #3a3a3a;
+}
+
+.landingNav a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   MAIN CARD
+   ========================= */
+
+.loginMain {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  z-index: 2;
+}
+
+.loginCardHead {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.avatarCircle {
+  width: 64px;
+  height: 64px;
+  background: #dff1f7;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+.loginTitle {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.loginSub {
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+/* =========================
+   FORM
+   ========================= */
+
+.loginCardBody {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldLabel {
+  font-size: 15px;
+  margin-top: 12px;
+}
+
+.fieldRow {
+  display: flex;
+  align-items: center;
+  background: #f3f7f9;
+  border-radius: 14px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+
+.fieldIcon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.fieldRow input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+  font-family: inherit;
+}
+
+/* =========================
+   ROLE SELECT
+   ========================= */
+
+.roleRow {
+  margin: 14px 0;
+}
+
+.roleLabel {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.chk {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+.chk input {
+  margin-right: 8px;
+}
+
+/* =========================
+   BUTTONS
+   ========================= */
+
+.loginBtn {
+  margin-top: 16px;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  border: 2px solid #000000;
+  font-family: inherit;
+}
+
+.loginBtn:hover {
+  background: #f2f2f2;
+}
+
+.linkBtn {
+  margin-left: 6px;
+  cursor: pointer;
+  color: #1a7fa6;
+  text-decoration: underline;
+}
+
+/* =========================
+   ERROR
+   ========================= */
+
+.errorBox {
+  margin-top: 12px;
+  padding: 10px;
+  background: #ffe0e0;
+  color: #b00000;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.landingFooter {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  opacity: 0.6;
+}
